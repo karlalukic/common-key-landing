@@ -1,19 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="CommonKey is the independent body corporate governance workspace. Manage building compliance, track capital projects, and retain your building's permanent history." />
+    <link rel="canonical" href="https://commonkeyapp.com/" />
     <meta property="og:title" content="CommonKey | Body Corporate Management & Compliance" />
     <meta property="og:description" content="CommonKey is the independent body corporate governance workspace. Manage building compliance, track capital projects, and retain your building's permanent history." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://commonkey.com.au" />
+    <meta property="og:url" content="https://commonkeyapp.com/" />
     <meta property="og:site_name" content="CommonKey" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="CommonKey | Body Corporate Management & Compliance" />
     <meta name="twitter:description" content="CommonKey is the independent body corporate governance workspace. Manage building compliance, track capital projects, and retain your building's permanent history." />
     <title>CommonKey | Body Corporate Management & Compliance</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="text/plain" href="https://commonkeyapp.com/llms.txt" title="LLM Context Summary for CommonKey" />
+    <link rel="describedby" href="https://commonkeyapp.com/ai-info" title="CommonKey AI & Research Fact Sheet" />
     <!-- Google Analytics 4 & Microsoft Clarity Tracking Bootstrap -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -25,21 +28,54 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "CommonKey",
-      "operatingSystem": "Web-based",
-      "applicationCategory": "BusinessApplication",
-      "description": "Institutional-grade body corporate and strata governance workspace purpose-built for volunteer committees.",
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "AUD"
-      },
-      "creator": {
-        "@type": "Organization",
-        "name": "CommonKey",
-        "url": "https://commonkey.com.au"
-      },
-      "keywords": "body corporate software, strata committee software, owners corporation platform, body corporate governance Australia"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://commonkeyapp.com/#organization",
+          "name": "CommonKey",
+          "legalName": "Mykrolabs Pty Ltd",
+          "identifier": "ABN 23 655 532 086",
+          "url": "https://commonkeyapp.com",
+          "email": "info@commonkeyapp.com",
+          "founder": {
+            "@type": "Person",
+            "name": "Karla Lukic"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Brisbane",
+            "addressRegion": "QLD",
+            "addressCountry": "AU"
+          },
+          "disambiguatingDescription": "Australian B2B/B2C SaaS governance platform for residential and commercial Body Corporate, Strata, and Owners Corporation schemes; not physical master-key locksmith hardware, cryptographic utilities, or non-Australian real estate brokerages."
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://commonkeyapp.com/#software",
+          "name": "CommonKey",
+          "url": "https://commonkeyapp.com",
+          "operatingSystem": "Web-based",
+          "applicationCategory": "BusinessApplication",
+          "description": "Independent body corporate, strata, and owners corporation governance workspace purpose-built for Australian volunteer committees and white-labelled for strata management agencies.",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Australia"
+          },
+          "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "AUD",
+            "lowPrice": "299",
+            "highPrice": "899",
+            "offerCount": "3",
+            "url": "https://commonkeyapp.com/#pricing"
+          },
+          "publisher": {
+            "@id": "https://commonkeyapp.com/#organization"
+          },
+          "subjectOf": "https://commonkeyapp.com/ai-info",
+          "keywords": "body corporate software, strata committee software, owners corporation platform, body corporate governance Australia"
+        }
+      ]
     }
     </script>
   </head>

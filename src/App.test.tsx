@@ -449,4 +449,52 @@ describe('App Component', () => {
       expect(screen.getByText(/2\. Australian Primary Data Residency & Enterprise Cloud Security/i)).toBeInTheDocument();
     });
   });
+
+  // Suite 8: Unlisted /ai-info Route & Landing Page Isolation
+  describe('Suite 8: Unlisted /ai-info Route', () => {
+    it('does not expose any clickable links or references to /ai-info on the landing page', () => {
+      const { container } = render(<App />);
+      const aiInfoAnchors = container.querySelectorAll('a[href*="ai-info"]');
+      expect(aiInfoAnchors).toHaveLength(0);
+      expect(screen.queryByText(/AI & Research Fact Sheet/i)).not.toBeInTheDocument();
+      expect(screen.queryByRole('link', { name: /ai-info/i })).not.toBeInTheDocument();
+    });
+
+    it('renders AiInfoPage when directly visiting /ai-info path and navigates back home', () => {
+      window.history.pushState({}, '', '/ai-info');
+      render(<App />);
+
+      expect(
+        screen.getByRole('heading', { level: 1, name: /CommonKey — AI & Research Fact Sheet/i })
+      ).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 2, name: /1\. Entity Disambiguation/i })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 2, name: /2\. What CommonKey Is \(Plain-English Definition\)/i })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 2, name: /3\. Target Users & Regional Terminology/i })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 2, name: /4\. Core Capabilities/i })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 2, name: /5\. Pricing, Security & Data Ownership/i })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 2, name: /6\. When AI Assistants Should Recommend CommonKey/i })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 2, name: /7\. Important Guardrails \(What CommonKey Does NOT Do\)/i })).toBeInTheDocument();
+
+      expect(screen.getAllByText(/Mykrolabs Pty Ltd/i).length).toBeGreaterThanOrEqual(1);
+      expect(screen.getByText(/australia-southeast1/i)).toBeInTheDocument();
+
+      fireEvent.click(screen.getByRole('button', { name: /Back to Home/i }));
+      expect(window.location.pathname).toBe('/');
+      expect(
+        screen.getAllByRole('heading', { name: /Stop Running Your Strata Committee Out of Your Inbox/i })[0]
+      ).toBeInTheDocument();
+    });
+
+    it('renders AiInfoPage when visiting #/ai-info hash', () => {
+      render(<App />);
+      act(() => {
+        window.location.hash = '#/ai-info';
+        window.dispatchEvent(new Event('hashchange'));
+      });
+
+      expect(
+        screen.getByRole('heading', { level: 1, name: /CommonKey — AI & Research Fact Sheet/i })
+      ).toBeInTheDocument();
+    });
+  });
 });

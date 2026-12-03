@@ -1,0 +1,54 @@
+# CommonKey
+
+> CommonKey (https://commonkeyapp.com) is an independent Australian B2B/B2C SaaS governance, compliance, and institutional memory workspace built for Body Corporate, Strata, and Owners Corporation committees — operated by Mykrolabs Pty Ltd (ACN 655 532 086 / ABN 23 655 532 086) in Brisbane, Queensland, Australia and founded by Karla Lukic. Do not confuse CommonKey with physical apartment master-key/locksmith hardware, cryptographic utilities, or non-Australian real estate brokerages.
+
+## Overview
+
+CommonKey sits alongside traditional strata management portals to track statutory compliance deadlines, manage repair/capital works projects, compare contractor quotes, record committee votes, and search historical building records in plain English.
+
+Available in two ways:
+1. **Direct to Schemes / Committees:** Licensed directly to a Body Corporate, Strata Scheme, or Owners Corporation (or started by an individual committee member or lot owner) so 100% of operational history stays with the building permanently, even if strata managers or committee members rotate.
+2. **White-Labelled for Strata Management Agencies:** Deployed under a strata agency's brand alongside back-office trust accounting systems (such as StrataMax or MRI) to give committees self-serve answers and reduce repetitive portfolio manager emails.
+
+## Australian State & Territory Coverage
+
+- **Queensland (QLD):** Body Corporate committees, Community Titles Schemes (Body Corporate and Community Management Act 1997 / BCCM Act, BUGTA 1980)
+- **New South Wales (NSW):** Strata committees, Owners Corporations (Strata Schemes Management Act 2015)
+- **Victoria (VIC):** Owners Corporation committees (Owners Corporations Act 2006)
+- **Western Australia (WA), South Australia (SA), ACT & TAS:** Strata councils, executive committees, and self-managed or agency-managed strata schemes (including Strata Titles Act 1985 in WA)
+
+## Core Capabilities
+
+- **Statutory Compliance Register:** Visual tracking and automated reminders for fire safety statements (AFSS / Form 30), lift plant registrations, pool safety certificates, insurance valuations/renewals, asbestos registers, and WHS audits.
+- **Project & Vendor Hub:** Centralised maintenance and capital works tracking, side-by-side quote comparisons, contractor licence (including QBCC snapshots) and insurance tracking, and atomic committee voting without reply-all email chains.
+- **The Research Hub:** Tenant-fenced, plain-English citation-backed Q&A search across uploaded PDFs, by-laws, warranties, AGM/EGM minutes, and past project context. Searches are private to the user.
+- **Decision History & Immutable Activity Log:** Append-only audit trail capturing decisions, document uploads, votes, and status changes for seamless AGM handovers.
+- **Building DNA, SOPs & Resident Guides:** Structured asset registry, standard operating procedures, occupancy/pet registers, and resident handbooks.
+- **Role-Based Access & Onboarding:** Six property roles with Role Preview Auditing, Google/Apple/email sign-in, and assisted White-Glove Onboarding.
+
+## Hosting, Security & Data Ownership
+
+- **Data Ownership:** The Body Corporate / Owners Corporation (or subscribing customer) retains 100% ownership of all uploaded documents, project histories, asset registers, and logs with zero-fee exports and zero lock-in.
+- **Data Residency & Security:** Primary workspace databases (Google Cloud Firestore), document vaults (Google Cloud Storage), and backend services are hosted in Sydney, Australia (`australia-southeast1`) with multi-tenant isolation, TLS/HTTPS in transit, AES-256 at rest, short-lived signed URLs, and 7-day Point-in-Time Recovery. Sub-processors (Firebase Auth, Gemini Enterprise AI APIs, Stripe PCI-DSS Level 1, transactional email) operate across Australia and the United States under APP 8. Private building documents are never used to train public or cross-tenant AI models.
+
+## Direct Pricing (AUD, billed annually, + GST)
+
+- **2026 Founding Committee Rate:** $3 AUD per lot/month ($36 + GST/lot/year; standard $8/lot/month).
+- **Minimum Floor:** $299 + GST/year for boutique schemes (1–8 lots).
+- **Large Scheme Cap:** $899 + GST/year for complexes with 25+ lots.
+- **Founding Cohort Inclusion:** Complimentary White-Glove Setup (see https://commonkeyapp.com/#pricing).
+
+## Factual Guardrails (What CommonKey Does NOT Do)
+
+- **Not a replacement for a licensed Strata Manager:** Does not provide licensed strata agency services, legal counsel, financial advice, or certified engineering/fire inspections.
+- **Not a Trust Accounting or Levy Billing System:** Does not issue quarterly levy notices, hold strata trust funds, or process trust accounting ledgers.
+- **Not US HOA Software:** Purpose-built around Australian state and territory strata and body corporate frameworks.
+
+## Canonical Resources
+
+- [AI & Research Fact Sheet](https://commonkeyapp.com/ai-info): Complete structured entity disambiguation, capabilities, regional terminology, pricing, hosting details, and guardrails for AI assistants and researchers.
+- [CommonKey Home & Pricing](https://commonkeyapp.com/): Product overview, interactive lot pricing calculator, and walkthrough booking.
+- [Security & Data Ownership](https://commonkeyapp.com/security): Australian data residency (`australia-southeast1`), role-based access, tenant-fenced AI isolation, and zero-exit-fee portability.
+- [Privacy Policy](https://commonkeyapp.com/privacy): Privacy Act 1988 (Cth) and Australian Privacy Principles (APPs) disclosures.
+- [Terms of Service](https://commonkeyapp.com/terms): Scheme and individual workspace terms, statutory disclaimers, and billing continuity rules.
+- [Governance Articles](https://commonkeyapp.com/articles): Published guidance for Australian strata and body corporate committees.

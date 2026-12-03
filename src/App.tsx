@@ -36,6 +36,7 @@ import ArticlesPage from './components/ArticlesPage';
 import TermsOfServicePage from './components/TermsOfServicePage';
 import PrivacyPolicyPage from './components/PrivacyPolicyPage';
 import SecurityPage from './components/SecurityPage';
+import AiInfoPage from './components/AiInfoPage';
 import InterestFormSection from './components/InterestFormSection';
 import { getAllArticles, Article } from './data/articles';
 import {
@@ -176,7 +177,7 @@ const BrowserFrame = ({
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
-  const [currentView, setCurrentView] = useState<'landing' | 'articles' | 'terms' | 'privacy' | 'security'>('landing');
+  const [currentView, setCurrentView] = useState<'landing' | 'articles' | 'terms' | 'privacy' | 'security' | 'ai-info'>('landing');
   const [currentArticleSlug, setCurrentArticleSlug] = useState<string | undefined>(undefined);
   const [articles, setArticles] = useState<Article[]>(() => getAllArticles() || []);
   const [lotsCount, setLotsCount] = useState<number>(12);
@@ -225,6 +226,10 @@ export default function App() {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       } else if (hash === '#/security' || hash === '#security' || pathname === '/security') {
         setCurrentView('security');
+        setCurrentArticleSlug(undefined);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else if (hash === '#/ai-info' || hash === '#ai-info' || pathname === '/ai-info') {
+        setCurrentView('ai-info');
         setCurrentArticleSlug(undefined);
         window.scrollTo({ top: 0, behavior: 'smooth' });
       } else {
@@ -527,6 +532,15 @@ Walkthrough: ${CALENDAR_LINK}`;
       ) : currentView === 'security' ? (
         <SecurityPage
           onGoHome={() => navigateToHomeSection()}
+        />
+      ) : currentView === 'ai-info' ? (
+        <AiInfoPage
+          onGoHome={() => navigateToHomeSection()}
+          onNavigateToLegal={(route) => {
+            if (route === 'security') navigateToSecurity();
+            else if (route === 'privacy') navigateToPrivacy();
+            else if (route === 'terms') navigateToTerms();
+          }}
         />
       ) : (
         <>
